@@ -294,7 +294,7 @@ FSM은 현재 상태와 미리 정의한 전환 조건에 따라 행동을 선�
 |상태별 행동 실행|선택된 상태의 규칙에 따라 이동과 시선 방향을 결정한다.|
 |상태 전환 처리|새 상태에 필요한 타이머와 행동 진행 정보를 초기화한다.|
 
-<img src="assets/figures/fsm.png" alt="FSM 상태 전환도" width="900">
+<img src="assets/figures/FSM.png" alt="FSM 상태 전환도" width="900">
 
 ### 5.2 BT+GOAP 구성
 
