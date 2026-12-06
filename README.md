@@ -894,7 +894,7 @@ AI-X_drone-game-ai-deeplr/
         │       │   ├── LSTM_lstm_seed{1..5}.{csv,settings.json,traj.csv}          # LSTM 시드별 평가 결과·설정·궤적
         │       │   ├── compare_analysis.md                                        # 처치율·재탐지 등 통계 비교 보고서
         │       │   └── runs_summary.csv                                           # 평가 실행별 주요 지표 요약
-        │       └── relocation/        # 원거리 재은신 200사례, main과 동일한 구성
+        │       └── relocation/        # 재은신 200사례, main과 동일한 구성
         │
         └── 4_평가결과-validation/
             └── results/validation/    # results/test와 동일한 구조
