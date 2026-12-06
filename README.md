@@ -803,34 +803,34 @@ AI-X_drone-game-ai-deeplr/
 ├── LICENSE                            # MIT 라이선스
 └── assets/
     ├── figures/                       # README에 들어가는 그림
-    │   ├── FSM.png
-    │   ├── BT_GOAP.png
-    │   ├── graph-c-heatmap.svg
-    │   ├── graph-e-interval.svg
-    │   ├── graph-f-survival.svg
-    │   ├── graph-g-reacquisition-visibility.svg
-    │   └── graph-h-seed-stability.svg
+    │   ├── FSM.png                                                                # FSM 상태 전이 구조도
+    │   ├── BT_GOAP.png                                                            # BT+GOAP 의사결정 구조도
+    │   ├── graph-c-heatmap.svg                                                    # 시나리오·행동 유형별 처치율 히트맵
+    │   ├── graph-e-interval.svg                                                   # 처치율 비교 (학습 시드 평균·표준편차)
+    │   ├── graph-f-survival.svg                                                   # 시간에 따른 플레이어 생존 비율
+    │   ├── graph-g-reacquisition-visibility.svg                                   # AI별 재탐지율 비교
+    │   └── graph-h-seed-stability.svg                                             # 학습 시드별 처치율·처치 시간 비교
     │
     └── drone/                         # 재현 자료
         ├── 1_코드-문서-모델/
         │   ├── README.md              # 재현 자료 사용법
         │   ├── models/                # 평가에 쓴 ONNX 모델 10개
-        │   │   ├── ppo_seed{1..5}.onnx
-        │   │   └── lstm_seed{1..5}.onnx
+        │   │   ├── ppo_seed{1..5}.onnx                                            # 시드 1~5의 PPO(MLP) 평가 모델
+        │   │   └── lstm_seed{1..5}.onnx                                           # 시드 1~5의 PPO+LSTM 평가 모델
         │   ├── training/              # 학습 스크립트
-        │   │   ├── setup_python.ps1
-        │   │   ├── requirements.txt
-        │   │   ├── train.ps1
-        │   │   ├── train_all.ps1
-        │   │   ├── export_run.py
-        │   │   ├── param_count.py
+        │   │   ├── setup_python.ps1                                               # Python 가상환경 및 학습 패키지 설치
+        │   │   ├── requirements.txt                                               # 학습에 필요한 Python 패키지와 버전
+        │   │   ├── train.ps1                                                      # 모델·시드 하나의 학습 실행
+        │   │   ├── train_all.ps1                                                  # PPO·LSTM의 여러 시드 학습 일괄 실행
+        │   │   ├── export_run.py                                                  # 학습 곡선·모델·실행 정보 정리 및 요약 갱신
+        │   │   ├── param_count.py                                                 # 학습 모델의 파라미터 수 계산
         │   │   └── configs/
-        │   │       └── ppo_drone.yaml
+        │   │       └── ppo_drone.yaml                                             # PPO·LSTM 공통 학습 설정
         │   ├── evaluation/            # 평가·분석
-        │   │   ├── evaluate.ps1
-        │   │   ├── eval_ppo.ps1
-        │   │   ├── compare_analysis.py
-        │   │   ├── compare_runs.py
+        │   │   ├── evaluate.ps1                                                   # 실행 빌드로 AI별 평가 수행
+        │   │   ├── eval_ppo.ps1                                                   # 모델 반영 후 Unity 빌드·평가·분석 실행
+        │   │   ├── compare_analysis.py                                            # 평가 CSV 통계 분석 및 보고서 생성
+        │   │   ├── compare_runs.py                                                # 보관 결과와 재평가 결과의 사례별 일치 비교
         │   │   └── reference/
         │   │       └── Validation/    # 규칙 AI 기준 결과
         │   │           ├── main/
@@ -838,62 +838,62 @@ AI-X_drone-game-ai-deeplr/
         │   ├── unity/                 # 비교 환경 소스 스냅샷
         │   │   └── Assets/Game/Comparison/
         │   │       ├── Editor/
-        │   │       │   └── ComparisonTools.cs
+        │   │       │   └── ComparisonTools.cs                                     # Unity 비교 씬 생성·검증 및 Windows 빌드 도구
         │   │       ├── Scenes/
-        │   │       │   └── Comparison.unity
+        │   │       │   └── Comparison.unity                                       # 드론 AI 비교 실험용 Unity 씬
         │   │       ├── Resources/
         │   │       └── Runtime/
-        │   │           ├── ComparisonManager.cs
-        │   │           ├── CompareSettings.cs
-        │   │           ├── DroneEnv.cs
-        │   │           ├── ArenaMap.cs
-        │   │           ├── GridNav.cs
-        │   │           ├── Scenario.cs
-        │   │           ├── ScenarioPlayer.cs
-        │   │           ├── DronePursuitAgent.cs
-        │   │           ├── EpisodeMetrics.cs
+        │   │           ├── ComparisonManager.cs                                   # 학습·평가 진행 및 병렬 아레나 관리
+        │   │           ├── CompareSettings.cs                                     # 비교 실험 설정과 실행 옵션 정의
+        │   │           ├── DroneEnv.cs                                            # 공통 관측·행동·보상 및 에피소드 환경
+        │   │           ├── ArenaMap.cs                                            # 아레나 장애물과 공간 정보 관리
+        │   │           ├── GridNav.cs                                             # 비행·지상 격자 및 A* 경로 탐색
+        │   │           ├── Scenario.cs                                            # 시나리오·데이터 분할 정의 및 사례 생성
+        │   │           ├── ScenarioPlayer.cs                                      # 플레이어의 이동·은신·반응형 도주 제어
+        │   │           ├── DronePursuitAgent.cs                                   # ML-Agents 학습용 관측·행동·보상 연결
+        │   │           ├── EpisodeMetrics.cs                                      # 에피소드별 성능 지표 수집
         │   │           └── Brains/
-        │   │               ├── FsmBrain.cs
-        │   │               ├── BtGoapBrain.cs
-        │   │               ├── RuleCommon.cs
-        │   │               ├── PolicyBrains.cs
-        │   │               └── IDroneBrain.cs
+        │   │               ├── FsmBrain.cs                                        # 유한 상태 머신 기반 드론 AI
+        │   │               ├── BtGoapBrain.cs                                     # 행동 트리와 GOAP 기반 드론 AI
+        │   │               ├── RuleCommon.cs                                      # 규칙 AI 공통 기억·이동·행동 구현
+        │   │               ├── PolicyBrains.cs                                    # PPO·LSTM ONNX 정책 추론 및 AI 생성
+        │   │               └── IDroneBrain.cs                                     # 드론 AI 공통 인터페이스
         │   ├── source-dependencies/   # 이동·센서·사격 공통 코드, ProjectSettings
         │   ├── report/
-        │   │   ├── index.html
-        │   │   └── training.html
+        │   │   ├── index.html                                                     # 네 AI의 평가 결과 HTML 보고서
+        │   │   └── training.html                                                  # PPO·LSTM 학습 결과와 곡선 HTML 보고서
         │   ├── docs/
-        │   │   ├── REPRODUCIBILITY.md
-        │   │   ├── build_identity.json
-        │   │   ├── file_manifest.json
-        │   │   ├── source_manifest.json
-        │   │   ├── original_*.md
+        │   │   ├── REPRODUCIBILITY.md                                             # 재현 절차·범위 및 제약 안내
+        │   │   ├── build_identity.json                                            # 학습·평가 빌드 식별 해시와 검증 기록
+        │   │   ├── file_manifest.json                                             # 배포 파일별 경로·크기·SHA-256 목록
+        │   │   ├── source_manifest.json                                           # 원본 파일과 배포 파일의 경로 대응 목록
+        │   │   ├── original_*.md                                                  # 원본 실험 문서 보관본
         │   │   └── reeval/
         │   └── tools/
-        │       └── verify_package.py
+        │       └── verify_package.py                                              # 파일 해시·모델 일치·평가 사례 수 검사
         │
         ├── 2_학습기록-artifacts/
         │   └── artifacts/training/
-        │       ├── summary.csv
-        │       ├── param_counts.json
+        │       ├── summary.csv                                                    # 학습 실행별 성능·시간 등 요약
+        │       ├── param_counts.json                                              # 모델별 파라미터 수 기록
         │       └── final/{ppo,lstm}/<모델>_seedN_<시각>/
-        │           ├── config.yaml
-        │           ├── configuration.yaml
-        │           ├── curve.csv
-        │           ├── run_info.json
+        │           ├── config.yaml                                                # 해당 학습 실행에 사용한 입력 설정
+        │           ├── configuration.yaml                                         # ML-Agents가 저장한 전체 실행 설정
+        │           ├── curve.csv                                                  # 학습 스텝별 보상·손실 등 지표
+        │           ├── run_info.json                                              # 학습 실행 환경·시간·설정·빌드 정보
         │           └── run_logs/
-        │               └── training_status.json
+        │               └── training_status.json                                   # 학습 진행 상태와 체크포인트 정보
         │
         ├── 3_평가결과-test/
         │   └── results/test/
-        │       ├── run_info.json
+        │       ├── run_info.json                                                  # 평가 환경·실행 조건·모델 해시 기록
         │       ├── main/              # 주 시나리오 800사례
-        │       │   ├── FSM.{csv,settings.json,traj.csv}
-        │       │   ├── BTGOAP.{csv,settings.json,traj.csv}
-        │       │   ├── PPO_ppo_seed{1..5}.{csv,settings.json,traj.csv}
-        │       │   ├── LSTM_lstm_seed{1..5}.{csv,settings.json,traj.csv}
-        │       │   ├── compare_analysis.md
-        │       │   └── runs_summary.csv
+        │       │   ├── FSM.{csv,settings.json,traj.csv}                           # FSM 평가 결과·실행 설정·이동 궤적
+        │       │   ├── BTGOAP.{csv,settings.json,traj.csv}                        # BT+GOAP 평가 결과·실행 설정·이동 궤적
+        │       │   ├── PPO_ppo_seed{1..5}.{csv,settings.json,traj.csv}            # PPO 시드별 평가 결과·설정·궤적
+        │       │   ├── LSTM_lstm_seed{1..5}.{csv,settings.json,traj.csv}          # LSTM 시드별 평가 결과·설정·궤적
+        │       │   ├── compare_analysis.md                                        # 처치율·재탐지 등 통계 비교 보고서
+        │       │   └── runs_summary.csv                                           # 평가 실행별 주요 지표 요약
         │       └── relocation/        # 원거리 재은신 200사례, main과 동일한 구성
         │
         └── 4_평가결과-validation/
