@@ -783,8 +783,23 @@ PPO+LSTM의 정책망 파라미터 수는 PPO(MLP)의 약 3.13배이다. 공통 
 |`report/`|평가 결과와 학습 곡선 보고서|
 
 ### 11 관련 연구 
+[1] J. Schulman, F. Wolski, P. Dhariwal, A. Radford, and O. Klimov, “Proximal policy optimization algorithms,” arXiv preprint arXiv:1707.06347, 2017. doi: 10.48550/arXiv.1707.06347.
 
+[2] S. Hochreiter and J. Schmidhuber, “Long short-term memory,” Neural Computation, vol. 9, no. 8, pp. 1735–1780, 1997. doi: 10.1162/neco.1997.9.8.1735.
 
+[3] M. Hausknecht and P. Stone, “Deep recurrent Q-learning for partially observable MDPs,” arXiv preprint arXiv:1507.06527, 2015. doi: 10.48550/arXiv.1507.06527.
+
+[4] J. Orkin, “Three states and a plan: The A.I. of F.E.A.R.,” presented at the Game Developers Conference (GDC), 2006. [Online]. Available: 발표 원문.
+
+[5] M. Colledanchise and P. Ögren, “Behavior trees in robotics and AI: An introduction,” arXiv preprint arXiv:1709.00084, 2017. doi: 10.48550/arXiv.1709.00084.
+
+[6] A. Juliani et al., “Unity: A general platform for intelligent agents,” arXiv preprint arXiv:1809.02627, ver. 2, 2020. [Online]. Available: https://arxiv.org/abs/1809.02627v2.
+
+[7] Unity Technologies, “Training configuration file,” Unity ML-Agents Toolkit, GitHub. Accessed: Dec. 6, 2026. [Online]. Available: 공식 문서.
+
+[8] P. Henderson, R. Islam, P. Bachman, J. Pineau, D. Precup, and D. Meger, “Deep reinforcement learning that matters,” in Proc. AAAI Conference on Artificial Intelligence, 2018. [Online]. Available: 공개 원문.
+
+[9] R. Agarwal, M. Schwarzer, P. S. Castro, A. Courville, and M. G. Bellemare, “Deep reinforcement learning at the edge of the statistical precipice,” in Advances in Neural Information Processing Systems, vol. 34, 2021. [Online]. Available: 학회 공식 논문 페이지.
 
 
 
