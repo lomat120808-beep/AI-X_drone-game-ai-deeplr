@@ -1,0 +1,56 @@
+{
+    "run_id":  "lstm_seed5_20261204-232001",
+    "phase":  "final",
+    "model":  "LSTM",
+    "tag":  "",
+    "seed":  5,
+    "max_steps":  3000000,
+    "arenas":  8,
+    "start":  "2026-12-05T14:54:23.8478443+09:00",
+    "end":  "2026-12-05T15:11:22.1389088+09:00",
+    "wall_seconds":  3298.2,
+    "wall_minutes":  55.0,
+    "steps_per_sec":  null,
+    "final_cumulative_reward":  11.113581657409668,
+    "final_episode_length":  441.7755126953125,
+    "params":  {
+                   "policy":  72527,
+                   "critic":  72257,
+                   "total":  144784
+               },
+    "checkpoints":  [
+                        "DronePursuit-1499979.onnx",
+                        "DronePursuit-1499979.pt",
+                        "DronePursuit-1999951.onnx",
+                        "DronePursuit-1999951.pt",
+                        "DronePursuit-2499956.onnx",
+                        "DronePursuit-2499956.pt",
+                        "DronePursuit-2999988.onnx",
+                        "DronePursuit-2999988.pt",
+                        "DronePursuit-3000116.onnx",
+                        "DronePursuit-3000116.pt",
+                        "DronePursuit-499889.onnx",
+                        "DronePursuit-499889.pt",
+                        "DronePursuit-999876.onnx",
+                        "DronePursuit-999876.pt"
+                    ],
+    "config_sha256":  "1dc02338029417f13debafafdcec943bb8e85d28e63c3d5e64566816d8217c93",
+    "base_config_sha256":  "e3dbe11ed484d3c3a99fec21bb363ba28edbfb5939bd129a0cb76243a1146848",
+    "build_sha256":  "71056ff7c80f1be9a04e013f24c117f282f27b572bc2ac60ef94e1c9bca557bc",
+    "hardware":  {
+                     "cpu":  "12th Gen Intel(R) Core(TM) i7-12700",
+                     "os":  "Windows-10-10.0.26200-SP0",
+                     "python":  "3.10.11"
+                 },
+    "path":  "runs\\final\\lstm\\lstm_seed5_20261204-232001",
+    "versions":  {
+                     "mlagents":  "1.1.0",
+                     "torch":  "2.2.2+cpu"
+                 },
+    "resumed":  true,
+    "resumed_from_step":  1999951,
+    "resume_note":  "1구간 2,360,000 스텝에서 수동 중단 → 2,000,000(1,999,951) 체크포인트부터 --resume. 2.0M~2.36M 구간은 다시 학습됨. 1구간은 동시 3개, 2구간은 단독 실행. training_status.json 없음(커리큘럼은 진행률 기준으로 복원).",
+    "segment1_start":  "2026-12-04T23:20:01+09:00",
+    "segment1_wall_seconds":  2279.9,
+    "segment2_wall_seconds":  1018.3
+}

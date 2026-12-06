@@ -1,0 +1,67 @@
+{
+  "runs": {
+    "lstm_seed1_20261204-204418": {
+      "policy": 72527,
+      "critic": 72257,
+      "total": 144784
+    },
+    "lstm_seed2_20261204-213359": {
+      "policy": 72527,
+      "critic": 72257,
+      "total": 144784
+    },
+    "lstm_seed3_20261204-213739": {
+      "policy": 72527,
+      "critic": 72257,
+      "total": 144784
+    },
+    "lstm_seed4_20261204-223020": {
+      "policy": 72527,
+      "critic": 72257,
+      "total": 144784
+    },
+    "lstm_seed5_20261204-232001": {
+      "policy": 72527,
+      "critic": 72257,
+      "total": 144784
+    },
+    "ppo_seed1_20261204-204358": {
+      "policy": 23183,
+      "critic": 22657,
+      "total": 45840
+    },
+    "ppo_seed2_20261204-204438": {
+      "policy": 23183,
+      "critic": 22657,
+      "total": 45840
+    },
+    "ppo_seed3_20261204-213449": {
+      "policy": 23183,
+      "critic": 22657,
+      "total": 45840
+    },
+    "ppo_seed4_20261204-222900": {
+      "policy": 23183,
+      "critic": 22657,
+      "total": 45840
+    },
+    "ppo_seed5_20261204-223410": {
+      "policy": 23183,
+      "critic": 22657,
+      "total": 45840
+    }
+  },
+  "models": {
+    "lstm": {
+      "policy": 72527,
+      "critic": 72257,
+      "total": 144784
+    },
+    "ppo": {
+      "policy": 23183,
+      "critic": 22657,
+      "total": 45840
+    }
+  },
+  "policy_gap_pct": 68.0
+}

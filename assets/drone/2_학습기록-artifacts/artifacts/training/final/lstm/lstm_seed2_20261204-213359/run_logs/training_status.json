@@ -1,0 +1,89 @@
+{
+    "sampling_seed": {
+        "lesson_num": 0
+    },
+    "stage": {
+        "lesson_num": 2
+    },
+    "DronePursuit": {
+        "checkpoints": [
+            {
+                "steps": 499992,
+                "file_path": "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-499992.onnx",
+                "reward": -1.8976001590490341,
+                "creation_time": 1796388198.5926871,
+                "auxillary_file_paths": [
+                    "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-499992.pt"
+                ]
+            },
+            {
+                "steps": 999875,
+                "file_path": "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-999875.onnx",
+                "reward": 7.630166247487068,
+                "creation_time": 1796388752.8533125,
+                "auxillary_file_paths": [
+                    "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-999875.pt"
+                ]
+            },
+            {
+                "steps": 1499877,
+                "file_path": "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-1499877.onnx",
+                "reward": 12.218500196933746,
+                "creation_time": 1796389307.4095416,
+                "auxillary_file_paths": [
+                    "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-1499877.pt"
+                ]
+            },
+            {
+                "steps": 1999954,
+                "file_path": "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-1999954.onnx",
+                "reward": 12.348500147461891,
+                "creation_time": 1796389871.079569,
+                "auxillary_file_paths": [
+                    "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-1999954.pt"
+                ]
+            },
+            {
+                "steps": 2499967,
+                "file_path": "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-2499967.onnx",
+                "reward": 12.355881990755305,
+                "creation_time": 1796390437.7456443,
+                "auxillary_file_paths": [
+                    "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-2499967.pt"
+                ]
+            },
+            {
+                "steps": 2999889,
+                "file_path": "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-2999889.onnx",
+                "reward": 12.392638096442589,
+                "creation_time": 1796391005.659919,
+                "auxillary_file_paths": [
+                    "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-2999889.pt"
+                ]
+            },
+            {
+                "steps": 3000017,
+                "file_path": "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-3000017.onnx",
+                "reward": 12.392638096442589,
+                "creation_time": 1796391005.7867908,
+                "auxillary_file_paths": [
+                    "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-3000017.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 3000017,
+            "file_path": "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit.onnx",
+            "reward": 12.392638096442589,
+            "creation_time": 1796391005.7867908,
+            "auxillary_file_paths": [
+                "runs\\final\\lstm\\lstm_seed2_20261204-213359\\DronePursuit\\DronePursuit-3000017.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cpu"
+    }
+}

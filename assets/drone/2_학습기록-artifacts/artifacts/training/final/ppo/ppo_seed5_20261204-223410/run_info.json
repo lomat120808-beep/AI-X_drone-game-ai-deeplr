@@ -1,0 +1,50 @@
+{
+  "run_id": "ppo_seed5_20261204-223410",
+  "phase": "final",
+  "model": "PPO",
+  "tag": "",
+  "seed": 5,
+  "max_steps": 3000000,
+  "arenas": 8,
+  "start": "2026-12-04T22:34:10.7258506+09:00",
+  "end": "2026-12-04T23:23:56.0781915+09:00",
+  "wall_seconds": 2985.4,
+  "wall_minutes": 49.8,
+  "steps_per_sec": 1004.9,
+  "final_cumulative_reward": 12.327764511108398,
+  "final_episode_length": 395.6400146484375,
+  "params": {
+    "policy": 23183,
+    "critic": 22657,
+    "total": 45840
+  },
+  "checkpoints": [
+    "DronePursuit-1499986.onnx",
+    "DronePursuit-1499986.pt",
+    "DronePursuit-1999895.onnx",
+    "DronePursuit-1999895.pt",
+    "DronePursuit-2499972.onnx",
+    "DronePursuit-2499972.pt",
+    "DronePursuit-2999879.onnx",
+    "DronePursuit-2999879.pt",
+    "DronePursuit-3000007.onnx",
+    "DronePursuit-3000007.pt",
+    "DronePursuit-499905.onnx",
+    "DronePursuit-499905.pt",
+    "DronePursuit-999940.onnx",
+    "DronePursuit-999940.pt"
+  ],
+  "config_sha256": "9acd6614e2d66a5cf070e87197960138b5a0d68d7e1a86ae613fe3cb65fadbd9",
+  "base_config_sha256": "e3dbe11ed484d3c3a99fec21bb363ba28edbfb5939bd129a0cb76243a1146848",
+  "build_sha256": "71056ff7c80f1be9a04e013f24c117f282f27b572bc2ac60ef94e1c9bca557bc",
+  "hardware": {
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+    "os": "Windows-10-10.0.26200-SP0",
+    "python": "3.10.11"
+  },
+  "path": "runs\\final\\ppo\\ppo_seed5_20261204-223410",
+  "versions": {
+    "mlagents": "1.1.0",
+    "torch": "2.2.2+cpu"
+  }
+}
