@@ -1,0 +1,37 @@
+{
+    "created":  "2026-12-05T18:18:46",
+    "split":  "Validation",
+    "cases_per_combo":  100,
+    "seeds":  [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+              ],
+    "tag":  "",
+    "agents":  [
+                   "FSM",
+                   "BTGOAP",
+                   "LSTM",
+                   "PPO"
+               ],
+    "relocation":  true,
+    "models_dir":  "%USERPROFILE%\\Desktop\\DroneTraining\\ComparisonModels",
+    "model_sha256":  {
+                         "lstm_seed1.onnx":  "23A64DD2919769B44365B7BC52A9ECFCFF8878019E7C48C7A23C230B29D11CDB",
+                         "lstm_seed2.onnx":  "3BCEC7196EBBE3954219F06EAE6D6B13D009D0B9808EC3549BF648FB3D63FDF6",
+                         "lstm_seed3.onnx":  "7000AC4BEC59C398D445303CD21943644D1FB14950F7163A482844A1D3A4BB5F",
+                         "lstm_seed4.onnx":  "FDF4AB4F786EED4A35A81BAC77177CAE9F4E1D6E29FB6B8243AA306A95612BA1",
+                         "lstm_seed5.onnx":  "CB86BA9C3BA7A52F03E4061847197B69798706B50D2FC2F99980040762ADA431",
+                         "ppo_seed1.onnx":  "484E2E53C606091C242D099B707A2DEF04FFF0C0357224CB3618F8970D30FB1C",
+                         "ppo_seed2.onnx":  "C64B1227781078203967B0C38ECD31F497E967F90BA08E5D753721BF8132F8CF",
+                         "ppo_seed3.onnx":  "038820E8ECB4FC3A153D18828AD076075841A305095F91F934CC5F51890F56C4",
+                         "ppo_seed4.onnx":  "BD446B9DEFDF0B4C578DE9F6EE14F1D8FA35721CCA52D80D690DD1D955C317B7",
+                         "ppo_seed5.onnx":  "3E6579706CBAAF7EB5365BFC16B5E6F5EEDF2A78EB5F8DD16A48CF210BA36529"
+                     },
+    "build_time":  "2026-12-05T17:57:44",
+    "unity":  "C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.23f1\\Editor\\Unity.exe",
+    "cpu":  "12th Gen Intel(R) Core(TM) i7-12700",
+    "os":  "Microsoft Windows 11 Home"
+}
