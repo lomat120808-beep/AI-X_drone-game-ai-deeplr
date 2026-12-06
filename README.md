@@ -1,6 +1,6 @@
 # AI-X_drone-game-ai-deeplr
 
-Unity 드론 게임 AI 구현 및 비교: FSM, BT+GOAP, PPO와 PPO+LSTM의 성능 및 실패 분석을 통한 게임 AI 개선 방안
+PPO 기반 드론 게임 AI 개선 및 비교: FSM, BT+GOAP, PPO와 PPO+LSTM의 성능 및 실패 분석을 통한 게임 AI 개선 방안
 
 ## Members
 
