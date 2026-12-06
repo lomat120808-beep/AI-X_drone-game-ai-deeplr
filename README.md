@@ -6,10 +6,10 @@ Unity 드론 추적 AI 비교: FSM, BT+GOAP, PPO와 PPO+LSTM의 성능 및 실�
 
 | Name | Department | Email |
 | --- | --- | --- |
-| 김해민 | 신소재공학부 | 이메일 입력 |
-| 송재용| 컴퓨터소프트웨어학부 | 이메일 입력 |
-| 장서린| 파이낸스경영학과 | 이메일 입력 |
-| 윤수인 | 화학공학과 | 이메일 입력 |
+| 김해민 | 신소재공학부 |haemin030417@gmail.com|
+| 송재용| 컴퓨터소프트웨어학부 | lomat6407@hanyang.ac.kr |
+| 장서린| 파이낸스경영학과 | rin5219@hanyang.ac.kr |
+| 윤수인 | 화학공학과 |sooin720@naver.com|
 
 ## 목차
 
