@@ -795,7 +795,78 @@ PPO+LSTM의 정책망 파라미터 수는 PPO(MLP)의 약 3.13배이다. 공통 
 |`unity/Assets/Game/Comparison/`|비교 환경 및 AI 구현 코드|
 |`report/`|평가 결과와 학습 곡선 보고서|
 
-### 11 관련 연구 
+### 11. 프로젝트 구조
+
+AI-X_drone-game-ai-deeplr/
+├── README.md                          # 프로젝트 보고서 (블로그 본문, 1~11절)
+├── LICENSE                            # MIT
+└── assets/
+    ├── figures/                       # README에 들어가는 그림
+    │   ├── FSM.png
+    │   ├── BT_GOAP.png
+    │   ├── graph-c-heatmap.svg
+    │   ├── graph-e-interval.svg
+    │   ├── graph-f-survival.svg
+    │   ├── graph-g-reacquisition-visibility.svg
+    │   └── graph-h-seed-stability.svg
+    │
+    └── drone/                         # 재현 자료
+        ├── 1_코드-문서-모델/
+        │   ├── README.md              # 재현 자료 사용법
+        │   ├── models/                # 평가에 쓴 ONNX 10개
+        │   │   ├── ppo_seed1~5.onnx
+        │   │   └── lstm_seed1~5.onnx
+        │   ├── training/              # 학습 스크립트
+        │   │   ├── setup_python.ps1, requirements.txt
+        │   │   ├── train.ps1, train_all.ps1
+        │   │   ├── export_run.py, param_count.py
+        │   │   └── configs/ppo_drone.yaml
+        │   ├── evaluation/            # 평가·분석
+        │   │   ├── evaluate.ps1, eval_ppo.ps1
+        │   │   ├── compare_analysis.py, compare_runs.py
+        │   │   └── reference/Validation/{main,relocation}/   # 규칙 AI 기준 결과
+        │   ├── unity/                 # 비교 환경 소스 스냅샷
+        │   │   └── Assets/Game/Comparison/
+        │   │       ├── Editor/ComparisonTools.cs
+        │   │       ├── Scenes/Comparison.unity
+        │   │       ├── Resources/
+        │   │       └── Runtime/
+        │   │           ├── ComparisonManager.cs, CompareSettings.cs
+        │   │           ├── DroneEnv.cs, ArenaMap.cs, GridNav.cs
+        │   │           ├── Scenario.cs, ScenarioPlayer.cs
+        │   │           ├── DronePursuitAgent.cs, EpisodeMetrics.cs
+        │   │           └── Brains/  FsmBrain.cs, BtGoapBrain.cs, RuleCommon.cs,
+        │   │                        PolicyBrains.cs, IDroneBrain.cs
+        │   ├── source-dependencies/   # 이동·센서·사격 공통 코드, ProjectSettings
+        │   ├── report/                # index.html, training.html
+        │   ├── docs/                  # REPRODUCIBILITY.md, build_identity.json,
+        │   │                          # file_manifest.json, source_manifest.json,
+        │   │                          # original_*.md, reeval/
+        │   └── tools/verify_package.py
+        │
+        ├── 2_학습기록-artifacts/
+        │   └── artifacts/training/
+        │       ├── summary.csv, param_counts.json
+        │       └── final/{ppo,lstm}/<모델>_seedN_<시각>/
+        │           ├── config.yaml, configuration.yaml
+        │           ├── curve.csv, run_info.json
+        │           └── run_logs/training_status.json
+        │
+        ├── 3_평가결과-test/
+        │   └── results/test/
+        │       ├── run_info.json
+        │       ├── main/                # 주 시나리오 800사례
+        │       │   ├── {FSM, BTGOAP, PPO_ppo_seed1~5, LSTM_lstm_seed1~5}
+        │       │   │     .csv / .settings.json / .traj.csv
+        │       │   ├── compare_analysis.md
+        │       │   └── runs_summary.csv
+        │       └── relocation/          # 원거리 재은신 200사례, 구성 동일
+        │
+        └── 4_평가결과-validation/
+            └── results/validation/      # test와 같은 구조
+
+
+### 12. 관련 연구 
 [1] J. Schulman, F. Wolski, P. Dhariwal, A. Radford, and O. Klimov, “Proximal policy optimization algorithms,” arXiv preprint arXiv:1707.06347, 2017. doi: 10.48550/arXiv.1707.06347.
 
 [2] S. Hochreiter and J. Schmidhuber, “Long short-term memory,” Neural Computation, vol. 9, no. 8, pp. 1735–1780, 1997. doi: 10.1162/neco.1997.9.8.1735.
