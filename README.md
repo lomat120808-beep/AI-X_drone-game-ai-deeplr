@@ -62,7 +62,7 @@ Unity 드론 게임 AI 비교: FSM, BT+GOAP, PPO와 PPO+LSTM의 성능 및 실�
 |---|---|---|
 |규칙 기반|FSM|상태와 전환 조건에 따라 행동을 선택한다.|
 |규칙 기반|BT+GOAP|BT가 목표 상태를 선택하고, GOAP가 행동 순서를 계획하고 실행한다.|
-|학습 기반|PPO|현재 제공되는 관측을 입력받아 행동을 결정하는 정책을 PPO로 학습한다.|
+|학습 기반|PPO(MLP)|현재 제공되는 관측을 입력받아 행동을 결정하는 정책을 PPO로 학습한다.|
 |학습 기반|PPO+LSTM|현재 관측과 이전 내부 상태를 활용하는 정책을 PPO로 학습한다.|
 
 프로젝트의 세부 목표는 다음과 같다.
@@ -605,7 +605,7 @@ PPO 계열의 결과는 학습 시드별 수치와 5개 시드의 평균 및 표
 
 성공 시 평균 처치 시간은 실패 케이스를 제외한 값이다. 따라서 어려운 케이스에서 많이 실패한 AI도 성공 케이스만 보면 짧은 처치 시간을 보일 수 있다. 이를 보완하기 위해 시간 초과를 60초에서 중도 절단으로 처리한 KM 중앙값을 함께 제시했다. 중도 절단은 관측이 종료될 때까지 처치가 발생하지 않았다는 의미이다.
 
-### 시야 상실과 재탐지 판정 
+#### 시야 상실과 재탐지 판정 
 
 관측되던 플레이어가 0.5초 이상 연속으로 보이지 않으면 하나의 시야 상실 사건으로 집계했다. 사건의 시작 시각은 0.5초가 지난 시점이 아니라, 처음 보이지 않기 시작한 시점으로 기록했다.
 
@@ -615,7 +615,7 @@ PPO 계열의 결과는 학습 시드별 수치와 5개 시드의 평균 및 표
 
 재탐지율은 재탐지 성공 사건 수를 전체 시야 상실 사건 수로 나누어 계산했다. 재탐지 시간은 처음 보이지 않기 시작한 시점부터, 성공 판정을 받은 연속 관측 구간의 시작 시점까지 측정했다. 따라서 성공 확인에 필요한 0.3초는 재탐지 시간에 추가하지 않는다.
 
-### 접촉 및 끼임 판정
+#### 접촉 및 끼임 판정
 
 접촉 시간은 접촉 상태로 기록된 물리 단계의 시간을 누적하여 계산했다. 끼임은 이동 명령의 평균 크기가 0.3을 초과하는데도 1초 동안 이동 거리가 0.15m 미만인 경우로 판정했다.
 
@@ -698,7 +698,7 @@ PPO+LSTM의 평균 처치율은 91.1%로 FSM의 90.9%와 가까웠으며, PPO(ML
 
 학습 모델의 ‘±’는 시드 간 표준편차이다.
 
-### 건물 내부, 고정 조건에서 나타난 시드별 실패
+#### 건물 내부, 고정 조건에서 나타난 시드별 실패
 
 가장 큰 차이는 건물 내부·고정 조건에서 나타났다. FSM과 BT+GOAP의 처치율은 모두 97.0%였지만, 두 학습 모델의 평균은 각각 39.8%였다. 평균만 보면 부분적으로 과제를 해결한 것처럼 보이지만, 실제로는 모델별 5개 시드 중 3개가 100케이스 모두에서 처치에 실패했다.
 
@@ -741,7 +741,7 @@ PPO+LSTM은 PPO(MLP)보다 처치율의 시드 간 표준편차가 작았다. �
 
 PPO(MLP) 시드 1은 성공 시 평균 처치 시간이 10.8초로 짧았지만, 처치율은 74.0%였다. 반면 PPO+LSTM 시드 2는 평균 처치 시간이 19.4초로 길었지만, 처치율은 99.4%였다.
 
-### LSTM 추가에 따른 차이
+#### LSTM 추가에 따른 차이
 
 PPO+LSTM의 평균 처치율은 PPO(MLP)보다 약 4.3%p 높았다. 그러나 같은 시드 번호끼리 비교하면 시드 1과 2에서는 PPO+LSTM이 높았고, 시드 3~5에서는 PPO(MLP)가 높았다.
 
@@ -765,7 +765,8 @@ PPO+LSTM의 평균 처치율은 PPO(MLP)보다 약 4.3%p 높았다. 그러나 �
 
 재은신에서는 네 가지 AI 모두 95% 이상의 처치율을 기록했다. PPO+LSTM의 평균 처치율은 98.5%, PPO(MLP)는 98.0%였으며, 규칙 기반 AI도 높은 성공률을 보였다. 따라서 이번 추가 시나리오에서는 모든 방식이 대체로 과제를 해결했다. 학습 모델은 성공한 케이스에서 평균 처치 시간이 더 짧았다. 
 
-### 재은신 플레이어 행동별 처치율
+#### 재은신 플레이어 행동별 처치율
+
 |플레이어 행동|FSM|BT+GOAP|PPO(MLP)|PPO+LSTM|
 |---|---:|---:|---:|---:|
 |고정|100.0%|100.0%|99.4 ± 0.9%|98.4 ± 2.6%|
@@ -820,7 +821,7 @@ PPO(MLP) 시드 1은 주 평가에서 에피소드당 평균 접촉 시간이 �
 
 개선 실험에서는 여러 요소를 동시에 바꾸기보다 변경 항목을 구분하여 효과를 확인한다. 특히 보상을 변경할 때는 누적 보상 증가만으로 개선을 판단하지 않고, 처치율과 재탐지율, 접촉 시간 등 과제 지표를 함께 비교한다.
 
-## 10. 실험 한계 및 재현 방법
+## 10. 실험 한계
 
 이번 실험은 특정 Unity 드론 추적 환경에서 구현한 네 가지 AI를 비교한 결과이다. 결과를 해석할 때 고려해야 할 정보·모델·평가 범위의 차이를 정리하고, 학습 설정과 평가 결과를 확인할 수 있는 자료를 함께 제공한다.
 
@@ -851,7 +852,7 @@ PPO+LSTM의 정책망 파라미터 수는 PPO(MLP)의 약 3.13배이다. 공통 
 
 ```text
 AI-X_drone-game-ai-deeplr/
-├── README.md                          # 프로젝트 보고서 (블로그 본문, 1~11절)
+├── README.md                          # 프로젝트 보고서 (블로그 본문, 1~12절)
 ├── LICENSE                            # MIT 라이선스
 └── assets/
     ├── figures/                       # README에 들어가는 그림
@@ -966,9 +967,9 @@ AI-X_drone-game-ai-deeplr/
 
 [6] A. Juliani et al., “Unity: A general platform for intelligent agents,” arXiv preprint arXiv:1809.02627, ver. 2, 2020. [Online]. Available: https://arxiv.org/abs/1809.02627v2.
 
-[7] Unity Technologies, “Training configuration file,” Unity ML-Agents Toolkit, GitHub. Accessed: Dec. 6, 2026. [Online]. Available: 공식 문서.
+[7] Unity Technologies, “Training configuration file,” Unity ML-Agents Toolkit, GitHub. Accessed: Dec. 6, 2026. [Online]. Available: https://docs.unity3d.com/Packages/com.unity.ml-agents@4.0/manual/Training-Configuration-File.html
 
-[8] P. Henderson, R. Islam, P. Bachman, J. Pineau, D. Precup, and D. Meger, “Deep reinforcement learning that matters,” in Proc. AAAI Conference on Artificial Intelligence, 2018. [Online]. Available: 공개 원문.
+[8] P. Henderson, R. Islam, P. Bachman, J. Pineau, D. Precup, and D. Meger, “Deep reinforcement learning that matters,” in Proc. AAAI Conference on Artificial Intelligence, 2018. [Online]. Available: arXiv:1709.06560.
 
 
 
