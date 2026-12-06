@@ -985,7 +985,6 @@ AI-X_drone-game-ai-deeplr/
 
 [8] P. Henderson, R. Islam, P. Bachman, J. Pineau, D. Precup, and D. Meger, “Deep reinforcement learning that matters,” in Proc. AAAI Conference on Artificial Intelligence, 2018. [Online]. Available: 공개 원문.
 
-[9] R. Agarwal, M. Schwarzer, P. S. Castro, A. Courville, and M. G. Bellemare, “Deep reinforcement learning at the edge of the statistical precipice,” in Advances in Neural Information Processing Systems, vol. 34, 2021. [Online]. Available: 학회 공식 논문 페이지.
 
 
 
