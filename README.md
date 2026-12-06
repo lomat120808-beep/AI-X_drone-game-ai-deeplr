@@ -2,6 +2,9 @@
 
 PPO 기반 드론 게임 AI 개선 및 비교: FSM, BT+GOAP, PPO와 PPO+LSTM의 성능 및 실패 분석을 통한 게임 AI 개선 방안
 
+동영상 링크
+https://youtu.be/UcfXU50kcP0
+
 ## Members
 
 | Name | Department | Role | Email |
