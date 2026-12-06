@@ -1,0 +1,29 @@
+{
+    "created":  "2026-12-06T21:36:53",
+    "purpose":  "Re-evaluation of archived models with a build rebuilt from unity-project",
+    "splits":  [
+                   "Validation",
+                   "Test"
+               ],
+    "cases_per_combo":  100,
+    "arenas":  4,
+    "build":  "unity-project/Builds/Comparison/DroneCompare.exe",
+    "build_sha256":  "145fc1a404656768712a639eaeaa69dad7cffd0f78241c0d2ccd85c144df4546",
+    "build_time":  "2026-12-06T21:00:04",
+    "unity":  "6000.3.23f1",
+    "model_sha256":  {
+                         "lstm_seed1.onnx":  "23a64dd2919769b44365b7bc52a9ecfcff8878019e7c48c7a23c230b29d11cdb",
+                         "lstm_seed2.onnx":  "3bcec7196ebbe3954219f06eae6d6b13d009d0b9808ec3549bf648fb3d63fdf6",
+                         "lstm_seed3.onnx":  "7000ac4bec59c398d445303cd21943644d1fb14950f7163a482844a1d3a4bb5f",
+                         "lstm_seed4.onnx":  "fdf4ab4f786eed4a35a81bac77177cae9f4e1d6e29fb6b8243aa306a95612ba1",
+                         "lstm_seed5.onnx":  "cb86ba9c3ba7a52f03e4061847197b69798706b50d2fc2f99980040762ada431",
+                         "ppo_seed1.onnx":  "484e2e53c606091c242d099b707a2def04fff0c0357224cb3618f8970d30fb1c",
+                         "ppo_seed2.onnx":  "c64b1227781078203967b0c38ecd31f497e967f90ba08e5d753721bf8132f8cf",
+                         "ppo_seed3.onnx":  "038820e8ecb4fc3a153d18828ad076075841a305095f91f934cc5f51890f56c4",
+                         "ppo_seed4.onnx":  "bd446b9defdf0b4c578de9f6ee14f1d8fa35721cca52d80d690dd1d955c317b7",
+                         "ppo_seed5.onnx":  "3e6579706cbaaf7eb5365bfc16b5e6f5eedf2a78eb5f8dd16a48cf210ba36529"
+                     },
+    "cpu":  "13th Gen Intel(R) Core(TM) i5-1335U",
+    "os":  "Microsoft Windows 11 Home",
+    "result":  "24,000/24,000 episodes identical to archived results (see *-compare.md)"
+}

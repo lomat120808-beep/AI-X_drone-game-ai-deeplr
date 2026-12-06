@@ -1,0 +1,1154 @@
+[
+  {
+    "source": "assignment/results/test/run_info.json",
+    "destination": "repository/results/test/run_info.json"
+  },
+  {
+    "source": "assignment/results/validation/run_info.json",
+    "destination": "repository/results/validation/run_info.json"
+  },
+  {
+    "source": "assignment/results/validation/main/BTGOAP.csv",
+    "destination": "repository/results/validation/main/BTGOAP.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/BTGOAP.settings.json",
+    "destination": "repository/results/validation/main/BTGOAP.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/main/BTGOAP.traj.csv",
+    "destination": "repository/results/validation/main/BTGOAP.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/compare_analysis.md",
+    "destination": "repository/results/validation/main/compare_analysis.md"
+  },
+  {
+    "source": "assignment/results/validation/main/FSM.csv",
+    "destination": "repository/results/validation/main/FSM.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/FSM.settings.json",
+    "destination": "repository/results/validation/main/FSM.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/main/FSM.traj.csv",
+    "destination": "repository/results/validation/main/FSM.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed1.csv",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed1.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed1.settings.json",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed1.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed1.traj.csv",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed1.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed2.csv",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed2.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed2.settings.json",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed2.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed2.traj.csv",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed2.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed3.csv",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed3.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed3.settings.json",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed3.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed3.traj.csv",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed3.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed4.csv",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed4.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed4.settings.json",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed4.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed4.traj.csv",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed4.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed5.csv",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed5.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed5.settings.json",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed5.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/main/LSTM_lstm_seed5.traj.csv",
+    "destination": "repository/results/validation/main/LSTM_lstm_seed5.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed1.csv",
+    "destination": "repository/results/validation/main/PPO_ppo_seed1.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed1.settings.json",
+    "destination": "repository/results/validation/main/PPO_ppo_seed1.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed1.traj.csv",
+    "destination": "repository/results/validation/main/PPO_ppo_seed1.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed2.csv",
+    "destination": "repository/results/validation/main/PPO_ppo_seed2.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed2.settings.json",
+    "destination": "repository/results/validation/main/PPO_ppo_seed2.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed2.traj.csv",
+    "destination": "repository/results/validation/main/PPO_ppo_seed2.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed3.csv",
+    "destination": "repository/results/validation/main/PPO_ppo_seed3.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed3.settings.json",
+    "destination": "repository/results/validation/main/PPO_ppo_seed3.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed3.traj.csv",
+    "destination": "repository/results/validation/main/PPO_ppo_seed3.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed4.csv",
+    "destination": "repository/results/validation/main/PPO_ppo_seed4.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed4.settings.json",
+    "destination": "repository/results/validation/main/PPO_ppo_seed4.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed4.traj.csv",
+    "destination": "repository/results/validation/main/PPO_ppo_seed4.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed5.csv",
+    "destination": "repository/results/validation/main/PPO_ppo_seed5.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed5.settings.json",
+    "destination": "repository/results/validation/main/PPO_ppo_seed5.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/main/PPO_ppo_seed5.traj.csv",
+    "destination": "repository/results/validation/main/PPO_ppo_seed5.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/main/runs_summary.csv",
+    "destination": "repository/results/validation/main/runs_summary.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/BTGOAP.csv",
+    "destination": "repository/results/validation/relocation/BTGOAP.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/BTGOAP.settings.json",
+    "destination": "repository/results/validation/relocation/BTGOAP.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/relocation/BTGOAP.traj.csv",
+    "destination": "repository/results/validation/relocation/BTGOAP.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/compare_analysis.md",
+    "destination": "repository/results/validation/relocation/compare_analysis.md"
+  },
+  {
+    "source": "assignment/results/validation/relocation/FSM.csv",
+    "destination": "repository/results/validation/relocation/FSM.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/FSM.settings.json",
+    "destination": "repository/results/validation/relocation/FSM.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/relocation/FSM.traj.csv",
+    "destination": "repository/results/validation/relocation/FSM.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed1.csv",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed1.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed1.settings.json",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed1.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed1.traj.csv",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed1.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed2.csv",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed2.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed2.settings.json",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed2.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed2.traj.csv",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed2.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed3.csv",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed3.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed3.settings.json",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed3.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed3.traj.csv",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed3.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed4.csv",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed4.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed4.settings.json",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed4.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed4.traj.csv",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed4.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed5.csv",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed5.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed5.settings.json",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed5.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/relocation/LSTM_lstm_seed5.traj.csv",
+    "destination": "repository/results/validation/relocation/LSTM_lstm_seed5.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed1.csv",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed1.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed1.settings.json",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed1.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed1.traj.csv",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed1.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed2.csv",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed2.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed2.settings.json",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed2.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed2.traj.csv",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed2.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed3.csv",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed3.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed3.settings.json",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed3.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed3.traj.csv",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed3.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed4.csv",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed4.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed4.settings.json",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed4.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed4.traj.csv",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed4.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed5.csv",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed5.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed5.settings.json",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed5.settings.json"
+  },
+  {
+    "source": "assignment/results/validation/relocation/PPO_ppo_seed5.traj.csv",
+    "destination": "repository/results/validation/relocation/PPO_ppo_seed5.traj.csv"
+  },
+  {
+    "source": "assignment/results/validation/relocation/runs_summary.csv",
+    "destination": "repository/results/validation/relocation/runs_summary.csv"
+  },
+  {
+    "source": "assignment/results/test/main/BTGOAP.csv",
+    "destination": "repository/results/test/main/BTGOAP.csv"
+  },
+  {
+    "source": "assignment/results/test/main/BTGOAP.settings.json",
+    "destination": "repository/results/test/main/BTGOAP.settings.json"
+  },
+  {
+    "source": "assignment/results/test/main/BTGOAP.traj.csv",
+    "destination": "repository/results/test/main/BTGOAP.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/main/compare_analysis.md",
+    "destination": "repository/results/test/main/compare_analysis.md"
+  },
+  {
+    "source": "assignment/results/test/main/FSM.csv",
+    "destination": "repository/results/test/main/FSM.csv"
+  },
+  {
+    "source": "assignment/results/test/main/FSM.settings.json",
+    "destination": "repository/results/test/main/FSM.settings.json"
+  },
+  {
+    "source": "assignment/results/test/main/FSM.traj.csv",
+    "destination": "repository/results/test/main/FSM.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed1.csv",
+    "destination": "repository/results/test/main/LSTM_lstm_seed1.csv"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed1.settings.json",
+    "destination": "repository/results/test/main/LSTM_lstm_seed1.settings.json"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed1.traj.csv",
+    "destination": "repository/results/test/main/LSTM_lstm_seed1.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed2.csv",
+    "destination": "repository/results/test/main/LSTM_lstm_seed2.csv"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed2.settings.json",
+    "destination": "repository/results/test/main/LSTM_lstm_seed2.settings.json"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed2.traj.csv",
+    "destination": "repository/results/test/main/LSTM_lstm_seed2.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed3.csv",
+    "destination": "repository/results/test/main/LSTM_lstm_seed3.csv"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed3.settings.json",
+    "destination": "repository/results/test/main/LSTM_lstm_seed3.settings.json"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed3.traj.csv",
+    "destination": "repository/results/test/main/LSTM_lstm_seed3.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed4.csv",
+    "destination": "repository/results/test/main/LSTM_lstm_seed4.csv"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed4.settings.json",
+    "destination": "repository/results/test/main/LSTM_lstm_seed4.settings.json"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed4.traj.csv",
+    "destination": "repository/results/test/main/LSTM_lstm_seed4.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed5.csv",
+    "destination": "repository/results/test/main/LSTM_lstm_seed5.csv"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed5.settings.json",
+    "destination": "repository/results/test/main/LSTM_lstm_seed5.settings.json"
+  },
+  {
+    "source": "assignment/results/test/main/LSTM_lstm_seed5.traj.csv",
+    "destination": "repository/results/test/main/LSTM_lstm_seed5.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed1.csv",
+    "destination": "repository/results/test/main/PPO_ppo_seed1.csv"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed1.settings.json",
+    "destination": "repository/results/test/main/PPO_ppo_seed1.settings.json"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed1.traj.csv",
+    "destination": "repository/results/test/main/PPO_ppo_seed1.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed2.csv",
+    "destination": "repository/results/test/main/PPO_ppo_seed2.csv"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed2.settings.json",
+    "destination": "repository/results/test/main/PPO_ppo_seed2.settings.json"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed2.traj.csv",
+    "destination": "repository/results/test/main/PPO_ppo_seed2.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed3.csv",
+    "destination": "repository/results/test/main/PPO_ppo_seed3.csv"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed3.settings.json",
+    "destination": "repository/results/test/main/PPO_ppo_seed3.settings.json"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed3.traj.csv",
+    "destination": "repository/results/test/main/PPO_ppo_seed3.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed4.csv",
+    "destination": "repository/results/test/main/PPO_ppo_seed4.csv"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed4.settings.json",
+    "destination": "repository/results/test/main/PPO_ppo_seed4.settings.json"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed4.traj.csv",
+    "destination": "repository/results/test/main/PPO_ppo_seed4.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed5.csv",
+    "destination": "repository/results/test/main/PPO_ppo_seed5.csv"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed5.settings.json",
+    "destination": "repository/results/test/main/PPO_ppo_seed5.settings.json"
+  },
+  {
+    "source": "assignment/results/test/main/PPO_ppo_seed5.traj.csv",
+    "destination": "repository/results/test/main/PPO_ppo_seed5.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/main/runs_summary.csv",
+    "destination": "repository/results/test/main/runs_summary.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/BTGOAP.csv",
+    "destination": "repository/results/test/relocation/BTGOAP.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/BTGOAP.settings.json",
+    "destination": "repository/results/test/relocation/BTGOAP.settings.json"
+  },
+  {
+    "source": "assignment/results/test/relocation/BTGOAP.traj.csv",
+    "destination": "repository/results/test/relocation/BTGOAP.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/compare_analysis.md",
+    "destination": "repository/results/test/relocation/compare_analysis.md"
+  },
+  {
+    "source": "assignment/results/test/relocation/FSM.csv",
+    "destination": "repository/results/test/relocation/FSM.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/FSM.settings.json",
+    "destination": "repository/results/test/relocation/FSM.settings.json"
+  },
+  {
+    "source": "assignment/results/test/relocation/FSM.traj.csv",
+    "destination": "repository/results/test/relocation/FSM.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed1.csv",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed1.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed1.settings.json",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed1.settings.json"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed1.traj.csv",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed1.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed2.csv",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed2.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed2.settings.json",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed2.settings.json"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed2.traj.csv",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed2.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed3.csv",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed3.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed3.settings.json",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed3.settings.json"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed3.traj.csv",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed3.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed4.csv",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed4.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed4.settings.json",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed4.settings.json"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed4.traj.csv",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed4.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed5.csv",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed5.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed5.settings.json",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed5.settings.json"
+  },
+  {
+    "source": "assignment/results/test/relocation/LSTM_lstm_seed5.traj.csv",
+    "destination": "repository/results/test/relocation/LSTM_lstm_seed5.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed1.csv",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed1.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed1.settings.json",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed1.settings.json"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed1.traj.csv",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed1.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed2.csv",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed2.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed2.settings.json",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed2.settings.json"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed2.traj.csv",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed2.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed3.csv",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed3.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed3.settings.json",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed3.settings.json"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed3.traj.csv",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed3.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed4.csv",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed4.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed4.settings.json",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed4.settings.json"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed4.traj.csv",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed4.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed5.csv",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed5.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed5.settings.json",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed5.settings.json"
+  },
+  {
+    "source": "assignment/results/test/relocation/PPO_ppo_seed5.traj.csv",
+    "destination": "repository/results/test/relocation/PPO_ppo_seed5.traj.csv"
+  },
+  {
+    "source": "assignment/results/test/relocation/runs_summary.csv",
+    "destination": "repository/results/test/relocation/runs_summary.csv"
+  },
+  {
+    "source": "assignment/models/lstm_seed1.onnx",
+    "destination": "repository/models/lstm_seed1.onnx"
+  },
+  {
+    "source": "assignment/models/lstm_seed2.onnx",
+    "destination": "repository/models/lstm_seed2.onnx"
+  },
+  {
+    "source": "assignment/models/lstm_seed3.onnx",
+    "destination": "repository/models/lstm_seed3.onnx"
+  },
+  {
+    "source": "assignment/models/lstm_seed4.onnx",
+    "destination": "repository/models/lstm_seed4.onnx"
+  },
+  {
+    "source": "assignment/models/lstm_seed5.onnx",
+    "destination": "repository/models/lstm_seed5.onnx"
+  },
+  {
+    "source": "assignment/models/ppo_seed1.onnx",
+    "destination": "repository/models/ppo_seed1.onnx"
+  },
+  {
+    "source": "assignment/models/ppo_seed2.onnx",
+    "destination": "repository/models/ppo_seed2.onnx"
+  },
+  {
+    "source": "assignment/models/ppo_seed3.onnx",
+    "destination": "repository/models/ppo_seed3.onnx"
+  },
+  {
+    "source": "assignment/models/ppo_seed4.onnx",
+    "destination": "repository/models/ppo_seed4.onnx"
+  },
+  {
+    "source": "assignment/models/ppo_seed5.onnx",
+    "destination": "repository/models/ppo_seed5.onnx"
+  },
+  {
+    "source": "assignment/report/index.html",
+    "destination": "repository/report/index.html"
+  },
+  {
+    "source": "assignment/report/training.html",
+    "destination": "repository/report/training.html"
+  },
+  {
+    "source": "assignment/evaluation/compare_analysis.py",
+    "destination": "repository/evaluation/compare_analysis.py"
+  },
+  {
+    "source": "assignment/evaluation/evaluate.ps1",
+    "destination": "repository/evaluation/evaluate.ps1"
+  },
+  {
+    "source": "assignment/evaluation/eval_ppo.ps1",
+    "destination": "repository/evaluation/eval_ppo.ps1"
+  },
+  {
+    "source": "assignment/evaluation/reference/Validation/main/BTGOAP.csv",
+    "destination": "repository/evaluation/reference/Validation/main/BTGOAP.csv"
+  },
+  {
+    "source": "assignment/evaluation/reference/Validation/main/FSM.csv",
+    "destination": "repository/evaluation/reference/Validation/main/FSM.csv"
+  },
+  {
+    "source": "assignment/evaluation/reference/Validation/relocation/BTGOAP.csv",
+    "destination": "repository/evaluation/reference/Validation/relocation/BTGOAP.csv"
+  },
+  {
+    "source": "assignment/evaluation/reference/Validation/relocation/FSM.csv",
+    "destination": "repository/evaluation/reference/Validation/relocation/FSM.csv"
+  },
+  {
+    "source": "assignment/unity/Packages/manifest.json",
+    "destination": "repository/unity/Packages/manifest.json"
+  },
+  {
+    "source": "assignment/unity/ProjectSettings/ProjectVersion.txt",
+    "destination": "repository/unity/ProjectSettings/ProjectVersion.txt"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Editor.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Editor.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Resources.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Resources.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Scenes.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Scenes.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Editor/ComparisonTools.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Editor/ComparisonTools.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Editor/ComparisonTools.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Editor/ComparisonTools.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Resources/ComparisonModels.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Resources/ComparisonModels.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Resources/ComparisonPrimitive.mat",
+    "destination": "repository/unity/Assets/Game/Comparison/Resources/ComparisonPrimitive.mat"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Resources/ComparisonPrimitive.mat.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Resources/ComparisonPrimitive.mat.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/ArenaMap.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/ArenaMap.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/ArenaMap.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/ArenaMap.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/Brains.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/Brains.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/CompareSettings.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/CompareSettings.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/CompareSettings.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/CompareSettings.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/ComparisonManager.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/ComparisonManager.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/ComparisonManager.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/ComparisonManager.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/DroneEnv.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/DroneEnv.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/DroneEnv.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/DroneEnv.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/DronePursuitAgent.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/DronePursuitAgent.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/DronePursuitAgent.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/DronePursuitAgent.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/EpisodeMetrics.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/EpisodeMetrics.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/EpisodeMetrics.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/EpisodeMetrics.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/GridNav.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/GridNav.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/GridNav.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/GridNav.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/Scenario.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/Scenario.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/Scenario.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/Scenario.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/ScenarioPlayer.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/ScenarioPlayer.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/ScenarioPlayer.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/ScenarioPlayer.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Scenes/Comparison.unity",
+    "destination": "repository/unity/Assets/Game/Comparison/Scenes/Comparison.unity"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Scenes/Comparison.unity.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Scenes/Comparison.unity.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/Brains/BtGoapBrain.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/Brains/BtGoapBrain.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/Brains/BtGoapBrain.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/Brains/BtGoapBrain.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/Brains/FsmBrain.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/Brains/FsmBrain.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/Brains/FsmBrain.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/Brains/FsmBrain.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/Brains/IDroneBrain.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/Brains/IDroneBrain.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/Brains/IDroneBrain.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/Brains/IDroneBrain.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/Brains/PolicyBrains.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/Brains/PolicyBrains.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/Brains/PolicyBrains.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/Brains/PolicyBrains.cs.meta"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/Brains/RuleCommon.cs",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/Brains/RuleCommon.cs"
+  },
+  {
+    "source": "assignment/unity/Assets/Game/Comparison/Runtime/Brains/RuleCommon.cs.meta",
+    "destination": "repository/unity/Assets/Game/Comparison/Runtime/Brains/RuleCommon.cs.meta"
+  },
+  {
+    "source": "assignment/training/export_run.py",
+    "destination": "repository/training/export_run.py"
+  },
+  {
+    "source": "assignment/training/param_count.py",
+    "destination": "repository/training/param_count.py"
+  },
+  {
+    "source": "assignment/training/requirements.txt",
+    "destination": "repository/training/requirements.txt"
+  },
+  {
+    "source": "assignment/training/setup_python.ps1",
+    "destination": "repository/training/setup_python.ps1"
+  },
+  {
+    "source": "assignment/training/train.ps1",
+    "destination": "repository/training/train.ps1"
+  },
+  {
+    "source": "assignment/training/train_all.ps1",
+    "destination": "repository/training/train_all.ps1"
+  },
+  {
+    "source": "assignment/training/configs/ppo_drone.yaml",
+    "destination": "repository/training/configs/ppo_drone.yaml"
+  },
+  {
+    "source": "assignment/training/TRAINING_PROTOCOL.md",
+    "destination": "repository/docs/original_training_protocol.md"
+  },
+  {
+    "source": "assignment/README.md",
+    "destination": "repository/docs/original_assignment_readme.md"
+  },
+  {
+    "source": "assignment/training/runs/summary.csv",
+    "destination": "repository/artifacts/training/summary.csv"
+  },
+  {
+    "source": "assignment/training/runs/final/param_counts.json",
+    "destination": "repository/artifacts/training/param_counts.json"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed1_20261204-204358/config.yaml",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed1_20261204-204358/config.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed1_20261204-204358/configuration.yaml",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed1_20261204-204358/configuration.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed1_20261204-204358/curve.csv",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed1_20261204-204358/curve.csv"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed1_20261204-204358/run_info.json",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed1_20261204-204358/run_info.json"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed2_20261204-204438/config.yaml",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed2_20261204-204438/config.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed2_20261204-204438/configuration.yaml",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed2_20261204-204438/configuration.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed2_20261204-204438/curve.csv",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed2_20261204-204438/curve.csv"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed2_20261204-204438/run_info.json",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed2_20261204-204438/run_info.json"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed3_20261204-213449/config.yaml",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed3_20261204-213449/config.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed3_20261204-213449/configuration.yaml",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed3_20261204-213449/configuration.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed3_20261204-213449/curve.csv",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed3_20261204-213449/curve.csv"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed3_20261204-213449/run_info.json",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed3_20261204-213449/run_info.json"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed4_20261204-222900/config.yaml",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed4_20261204-222900/config.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed4_20261204-222900/configuration.yaml",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed4_20261204-222900/configuration.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed4_20261204-222900/curve.csv",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed4_20261204-222900/curve.csv"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed4_20261204-222900/run_info.json",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed4_20261204-222900/run_info.json"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed5_20261204-223410/config.yaml",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed5_20261204-223410/config.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed5_20261204-223410/configuration.yaml",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed5_20261204-223410/configuration.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed5_20261204-223410/curve.csv",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed5_20261204-223410/curve.csv"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed5_20261204-223410/run_info.json",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed5_20261204-223410/run_info.json"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed5_20261204-223410/run_logs/training_status.json",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed5_20261204-223410/run_logs/training_status.json"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed4_20261204-222900/run_logs/training_status.json",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed4_20261204-222900/run_logs/training_status.json"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed3_20261204-213449/run_logs/training_status.json",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed3_20261204-213449/run_logs/training_status.json"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed2_20261204-204438/run_logs/training_status.json",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed2_20261204-204438/run_logs/training_status.json"
+  },
+  {
+    "source": "assignment/training/runs/final/ppo/ppo_seed1_20261204-204358/run_logs/training_status.json",
+    "destination": "repository/artifacts/training/final/ppo/ppo_seed1_20261204-204358/run_logs/training_status.json"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed1_20261204-204418/config.yaml",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed1_20261204-204418/config.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed1_20261204-204418/configuration.yaml",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed1_20261204-204418/configuration.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed1_20261204-204418/curve.csv",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed1_20261204-204418/curve.csv"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed1_20261204-204418/run_info.json",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed1_20261204-204418/run_info.json"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed2_20261204-213359/config.yaml",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed2_20261204-213359/config.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed2_20261204-213359/configuration.yaml",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed2_20261204-213359/configuration.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed2_20261204-213359/curve.csv",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed2_20261204-213359/curve.csv"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed2_20261204-213359/run_info.json",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed2_20261204-213359/run_info.json"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed3_20261204-213739/config.yaml",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed3_20261204-213739/config.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed3_20261204-213739/configuration.yaml",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed3_20261204-213739/configuration.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed3_20261204-213739/curve.csv",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed3_20261204-213739/curve.csv"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed3_20261204-213739/run_info.json",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed3_20261204-213739/run_info.json"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed4_20261204-223020/config.yaml",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed4_20261204-223020/config.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed4_20261204-223020/configuration.yaml",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed4_20261204-223020/configuration.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed4_20261204-223020/curve.csv",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed4_20261204-223020/curve.csv"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed4_20261204-223020/run_info.json",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed4_20261204-223020/run_info.json"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed5_20261204-232001/config.yaml",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed5_20261204-232001/config.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed5_20261204-232001/configuration.yaml",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed5_20261204-232001/configuration.yaml"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed5_20261204-232001/curve.csv",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed5_20261204-232001/curve.csv"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed5_20261204-232001/run_info.json",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed5_20261204-232001/run_info.json"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed5_20261204-232001/run_logs/training_status.json",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed5_20261204-232001/run_logs/training_status.json"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed4_20261204-223020/run_logs/training_status.json",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed4_20261204-223020/run_logs/training_status.json"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed3_20261204-213739/run_logs/training_status.json",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed3_20261204-213739/run_logs/training_status.json"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed2_20261204-213359/run_logs/training_status.json",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed2_20261204-213359/run_logs/training_status.json"
+  },
+  {
+    "source": "assignment/training/runs/final/lstm/lstm_seed1_20261204-204418/run_logs/training_status.json",
+    "destination": "repository/artifacts/training/final/lstm/lstm_seed1_20261204-204418/run_logs/training_status.json"
+  },
+  {
+    "source": "DeepLearningLab/Assets/Game/DroneControl/DroneAction.cs",
+    "destination": "repository/source-dependencies/Assets/Game/DroneControl/DroneAction.cs"
+  },
+  {
+    "source": "DeepLearningLab/Assets/Game/DroneControl/DroneAction.cs.meta",
+    "destination": "repository/source-dependencies/Assets/Game/DroneControl/DroneAction.cs.meta"
+  },
+  {
+    "source": "DeepLearningLab/Assets/Game/DroneControl/DroneTrainingMotor.cs",
+    "destination": "repository/source-dependencies/Assets/Game/DroneControl/DroneTrainingMotor.cs"
+  },
+  {
+    "source": "DeepLearningLab/Assets/Game/DroneControl/DroneTrainingMotor.cs.meta",
+    "destination": "repository/source-dependencies/Assets/Game/DroneControl/DroneTrainingMotor.cs.meta"
+  },
+  {
+    "source": "DeepLearningLab/Assets/Game/PursuitTraining/PursuitSensors.cs",
+    "destination": "repository/source-dependencies/Assets/Game/PursuitTraining/PursuitSensors.cs"
+  },
+  {
+    "source": "DeepLearningLab/Assets/Game/PursuitTraining/PursuitSensors.cs.meta",
+    "destination": "repository/source-dependencies/Assets/Game/PursuitTraining/PursuitSensors.cs.meta"
+  },
+  {
+    "source": "DeepLearningLab/Assets/Game/Scripts/DroneAttackRules.cs",
+    "destination": "repository/source-dependencies/Assets/Game/Scripts/DroneAttackRules.cs"
+  },
+  {
+    "source": "DeepLearningLab/Assets/Game/Scripts/DroneAttackRules.cs.meta",
+    "destination": "repository/source-dependencies/Assets/Game/Scripts/DroneAttackRules.cs.meta"
+  },
+  {
+    "source": "DeepLearningLab/Packages/packages-lock.json",
+    "destination": "repository/source-dependencies/Packages/packages-lock.json"
+  },
+  {
+    "source": "DeepLearningLab/ProjectSettings/ProjectSettings.asset",
+    "destination": "repository/source-dependencies/ProjectSettings/ProjectSettings.asset"
+  },
+  {
+    "source": "DeepLearningLab/ProjectSettings/TimeManager.asset",
+    "destination": "repository/source-dependencies/ProjectSettings/TimeManager.asset"
+  },
+  {
+    "source": "DeepLearningLab/ProjectSettings/TagManager.asset",
+    "destination": "repository/source-dependencies/ProjectSettings/TagManager.asset"
+  }
+]

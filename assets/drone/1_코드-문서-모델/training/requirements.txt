@@ -1,0 +1,7 @@
+# Python 3.10.x 필요 (ML-Agents Unity 패키지 4.0.0 ↔ mlagents 1.1.0)
+mlagents==1.1.0
+mlagents-envs==1.1.0
+onnx
+pyyaml
+pandas
+tabulate

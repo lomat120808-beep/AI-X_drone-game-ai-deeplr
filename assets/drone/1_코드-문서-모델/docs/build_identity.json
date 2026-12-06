@@ -1,0 +1,20 @@
+{
+  "hash_rule": "training/export_run.py build_hash(): sha256 over exe + every file directly under <exe>_Data (name + sha256)",
+  "training_build": {
+    "release_asset": "drone-training-windows.zip",
+    "build_sha256": "71056ff7c80f1be9a04e013f24c117f282f27b572bc2ac60ef94e1c9bca557bc",
+    "matches_all_training_records": true,
+    "checked": "2026-12-06"
+  },
+  "training_record_hashes": [
+    "71056ff7c80f1be9a04e013f24c117f282f27b572bc2ac60ef94e1c9bca557bc"
+  ],
+  "evaluation_build": {
+    "release_asset": "drone-eval-windows.zip",
+    "built_from": "a copy of the original Unity project (not distributed: contains third-party assets) with models/*.onnx in Assets/Game/Comparison/Resources/ComparisonModels",
+    "build_sha256": "145fc1a404656768712a639eaeaa69dad7cffd0f78241c0d2ccd85c144df4546",
+    "reproduces_archived_results": "24,000/24,000 episodes identical (Validation + Test, main + relocation)",
+    "checked": "2026-12-06"
+  },
+  "note": "An earlier version of this file listed 17f2ea88...acc as the packaged training build hash. Recomputing with the rule above gives 71056ff7...7bc for the packaged build, identical to all 10 training records."
+}
