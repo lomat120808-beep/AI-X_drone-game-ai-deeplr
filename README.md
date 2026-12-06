@@ -955,21 +955,23 @@ AI-X_drone-game-ai-deeplr/
 
 ## 12. 관련 연구 
 
-[1] J. Schulman, F. Wolski, P. Dhariwal, A. Radford, and O. Klimov, “Proximal policy optimization algorithms,” arXiv preprint arXiv:1707.06347, 2017. doi: 10.48550/arXiv.1707.06347.
+## 12. 관련 연구
 
-[2] S. Hochreiter and J. Schmidhuber, “Long short-term memory,” Neural Computation, vol. 9, no. 8, pp. 1735–1780, 1997. doi: 10.1162/neco.1997.9.8.1735.
+[1] J. Schulman, F. Wolski, P. Dhariwal, A. Radford, and O. Klimov, “Proximal policy optimization algorithms,” arXiv preprint arXiv:1707.06347, 2017. doi: 10.48550/arXiv.1707.06347. [Online]. Available: https://doi.org/10.48550/arXiv.1707.06347
 
-[3] M. Hausknecht and P. Stone, “Deep recurrent Q-learning for partially observable MDPs,” arXiv preprint arXiv:1507.06527, 2015. doi: 10.48550/arXiv.1507.06527.
+[2] S. Hochreiter and J. Schmidhuber, “Long short-term memory,” Neural Computation, vol. 9, no. 8, pp. 1735–1780, 1997. doi: 10.1162/neco.1997.9.8.1735. [Online]. Available: https://doi.org/10.1162/neco.1997.9.8.1735
 
-[4] J. Orkin, “Three states and a plan: The A.I. of F.E.A.R.,” presented at the Game Developers Conference (GDC), 2006. [Online]. Available: 발표 원문.
+[3] M. Hausknecht and P. Stone, “Deep recurrent Q-learning for partially observable MDPs,” arXiv preprint arXiv:1507.06527, 2015. doi: 10.48550/arXiv.1507.06527. [Online]. Available: https://doi.org/10.48550/arXiv.1507.06527
 
-[5] M. Colledanchise and P. Ögren, “Behavior trees in robotics and AI: An introduction,” arXiv preprint arXiv:1709.00084, 2017. doi: 10.48550/arXiv.1709.00084.
+[4] J. Orkin, “Three states and a plan: The A.I. of F.E.A.R.,” presented at the Game Developers Conference (GDC), 2006. [Online]. Available: https://www.gdcvault.com/play/1013282/Three-States-and-a-Plan
 
-[6] A. Juliani et al., “Unity: A general platform for intelligent agents,” arXiv preprint arXiv:1809.02627, ver. 2, 2020. [Online]. Available: https://arxiv.org/abs/1809.02627v2.
+[5] M. Colledanchise and P. Ögren, “Behavior trees in robotics and AI: An introduction,” arXiv preprint arXiv:1709.00084, 2017. doi: 10.48550/arXiv.1709.00084. [Online]. Available: https://doi.org/10.48550/arXiv.1709.00084
 
-[7] Unity Technologies, “Training configuration file,” Unity ML-Agents Toolkit, GitHub. Accessed: Dec. 6, 2026. [Online]. Available: https://docs.unity3d.com/Packages/com.unity.ml-agents@4.0/manual/Training-Configuration-File.html
+[6] A. Juliani et al., “Unity: A general platform for intelligent agents,” arXiv preprint arXiv:1809.02627, ver. 2, 2020. [Online]. Available: https://arxiv.org/abs/1809.02627v2
 
-[8] P. Henderson, R. Islam, P. Bachman, J. Pineau, D. Precup, and D. Meger, “Deep reinforcement learning that matters,” in Proc. AAAI Conference on Artificial Intelligence, 2018. [Online]. Available: arXiv:1709.06560.
+[7] Unity Technologies, “Training configuration file,” Unity ML-Agents Toolkit (Release 22), GitHub. Accessed: Dec. 6, 2026. [Online]. Available: https://github.com/Unity-Technologies/ml-agents/blob/release_22/docs/Training-Configuration-File.md
+
+[8] P. Henderson, R. Islam, P. Bachman, J. Pineau, D. Precup, and D. Meger, “Deep reinforcement learning that matters,” in Proc. AAAI Conference on Artificial Intelligence, 2018. [Online]. Available: https://arxiv.org/abs/1709.06560
 
 
 
