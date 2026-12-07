@@ -8,10 +8,10 @@ PPO 기반 드론 게임 AI 개선 및 비교: FSM, BT+GOAP, PPO와 PPO+LSTM의 
 
 | Name | Department | Role | Email |
 | --- | --- | --- | --- |
-| 김해민 | 신소재공학부 | 기획, 자료조사 정리(PPO 평가 관련 논문, 게임 AI  혹은 추적 관련 논문, Github 자료, 실제 게임 사례) | haemin030417@gmail.com |
+| 김해민 | 신소재공학부 | 기획, 관련 자료조사 정리(PPO 평가 관련 논문, 게임 AI  혹은 추적 관련 논문, Github 자료, 실제 게임 사례) | haemin030417@gmail.com |
 | 송재용 | 컴퓨터소프트웨어학부 | 기획, 게임 AI 및 플레이어 AI 개발, 게임 환경 구현, 각 게임 AI 실험 및 결과 정리| lomat6407@hanyang.ac.kr |
-| 장서린 | 파이낸스경영학과 | github 기술 블로그 제작 및 평가 자료 제작 | rin5219@hanyang.ac.kr |
-| 윤수인 | 화학공학과 | notion 페이지 제작 및 진행 상황 정리, QA 및 문제점 발견 | sooin720@naver.com |
+| 장서린 | 파이낸스경영학과 | github 기술 블로그 제작 및 AI 평가 자료 제작 및 분석 | rin5219@hanyang.ac.kr |
+| 윤수인 | 화학공학과 | notion 페이지 제작 및 진행 상황 정리, QA 및 AI 문제점 발견 | sooin720@naver.com |
 
 ## 목차
 
