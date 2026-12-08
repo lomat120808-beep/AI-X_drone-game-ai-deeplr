@@ -367,6 +367,13 @@ PPO(Proximal Policy Optimization)는 환경과 상호작용하며 수집한 경�
 ```
 
 이 과정은 학습 시 흐름이다. 학습된 모델을 게임에서 실행할 때는 관측에 따라 행동을 출력한다.
+PPO 학습에서는 행동을 선택하는 정책망과 현재 상황에서 앞으로 얻을 누적 보상을 추정하는 가치망을 사용한다. 정책망은 관측을 바탕으로 행동의 확률 분포를 만들고, 학습 중에는 이 분포에서 행동을 선택하여 다양한 움직임을 경험한다. 가치망은 실제 경험에서 얻은 보상이 기존 예상보다 좋았는지 판단하는 기준을 제공한다.
+
+정책을 갱신할 때는 선택한 행동이 예상보다 얼마나 좋은 결과로 이어졌는지를 나타내는 이점값(advantage)을 사용한다. 이점값이 양수이면 해당 행동의 선택 가능성을 높이고, 음수이면 낮추는 방향으로 학습한다. 본 프로젝트에서는 할인율과 GAE 설정을 사용하여 이후에 발생한 보상도 행동의 평가에 반영한다.
+
+예를 들어 드론이 장애물을 우회한 직후에는 명중 보상을 받지 못하더라도, 이후 플레이어를 다시 발견하고 공격에 성공하면 그 결과가 앞선 행동의 학습에도 반영될 수 있다. 다만 보상이 늦게 발생할수록 어떤 행동이 결과에 기여했는지 학습하기 어려울 수 있다.
+
+PPO는 경험을 수집한 기존 정책과 갱신 중인 정책이 같은 행동에 부여하는 확률의 비율을 사용한다. 클리핑 목적함수는 이 비율이 일정 범위를 벗어나는 방향의 변화로 얻는 학습상의 이득을 제한한다. 이를 통해 한 번의 갱신에서 정책이 지나치게 달라지는 것을 완화한다.
 
 #### 경험한 한계와 학습으로 시도할 대응
 
@@ -385,7 +392,21 @@ PPO(Proximal Policy Optimization)는 환경과 상호작용하며 수집한 경�
 - **학습 환경과의 연결:** Unity ML-Agents를 활용하여 게임 환경의 관측·행동·보상을 PPO 학습기에 연결했다. PPO(MLP)와 PPO+LSTM은 같은 학습기를 사용하며, 학습된 정책을 ONNX 모델로 내보내 Unity 환경에서 평가했다.
 
 
-### 5.4 두 정책의 과거 정보 활용 방식
+### 5.4 LSTM 구조와 두 정책의 과거 정보 활용 방식
+
+LSTM(Long Short-Term Memory)은 순서가 있는 정보를 처리하면서 이전 단계의 정보를 내부 상태로 전달하는 순환 신경망이다. PPO는 정책을 학습하는 알고리즘이고, LSTM은 정책 신경망을 구성하는 구조이다. 따라서 PPO+LSTM은 LSTM을 포함한 정책을 PPO로 학습한 모델을 의미한다.
+
+LSTM은 현재 입력과 이전 은닉 상태를 바탕으로 정보를 처리하며, 셀 상태를 통해 정보를 다음 단계로 전달한다. 이 과정에서 세 가지 게이트가 어떤 정보를 유지하고 갱신할지 조절한다.
+
+|구성 요소|역할|
+|---|---|
+|망각 게이트|이전 셀 상태의 정보를 얼마나 유지할지 조절한다.|
+|입력 게이트|현재 입력에서 얻은 새로운 정보를 셀 상태에 얼마나 반영할지 조절한다.|
+|출력 게이트|갱신된 셀 상태 중 현재 은닉 상태로 전달할 정보를 조절한다.|
+
+게이트의 동작은 개발자가 상황별 규칙으로 지정하는 것이 아니라 학습을 통해 결정된다. 이를 통해 현재 관측만으로 구분하기 어려운 상황에서도 이전 관측의 흐름을 행동 결정에 활용할 수 있다.
+
+드론 추적에서는 플레이어가 시야에서 사라지기 전의 이동 방향이나 드론이 접근해 온 과정이 이후 행동을 판단하는 단서가 될 수 있다. LSTM은 이러한 시간적 정보를 내부 상태에 반영할 수 있다.
 
 플레이어가 시야에서 사라지면 마지막 관측 위치와 추정 속도, 관측 이후 경과 시간이 추적의 단서가 된다. 이 항목은 PPO(MLP)와 PPO+LSTM 모두의 관측에 포함된다. 두 정책의 차이는 이러한 관측 외에 순환 내부 상태를 유지하고 활용하는지에 있다.
 
@@ -410,6 +431,56 @@ PPO(MLP)와 PPO+LSTM은 공통으로 은닉 유닛 128개와 2개 층을 사용�
 ### 5.6 코드 설명
 
 학습된 모델의 실행은 PolicyBrains.cs에서 담당한다. 두 모델 모두 46개 관측값을 받아 이동과 시선을 제어하는 5개 행동값을 출력한다.
+
+### 학습 시 관측 행동 보상 연결
+
+DronePursuitAgent.CollectObservations()는 DroneEnv.WriteObservation()이 생성한 46개 관측값을 ML-Agents에 전달한다.
+
+```text
+public override void CollectObservations(VectorSensor sensor)
+{
+    env.WriteObservation(obs);
+    foreach (float v in obs)
+        sensor.AddObservation(v);
+}
+```
+학습기가 반환한 다섯 개의 연속 행동값은 OnActionReceived()에서 DroneAction으로 변환하여 저장한다.
+```text
+public override void OnActionReceived(ActionBuffers actions)
+{
+    var a = actions.ContinuousActions;
+    Pending = new DroneAction(a[0], a[1], a[2], a[3], a[4]);
+    HasPending = true;
+}
+```
+ComparisonManager는 결정 요청과 ML-Agents 진행을 관리하고, 전달받은 행동을 환경에 적용한다. 환경이 계산한 보상은 AddReward()로 전달하고, 에피소드가 끝나면 EndEpisode()를 호출한다.
+```text
+ComparisonManager의 결정 요청
+→ DronePursuitAgent가 관측 전달
+→ ML-Agents 정책이 행동 생성
+→ OnActionReceived에서 행동 저장
+→ DroneEnv.Step으로 행동 적용 및 보상 계산
+→ AddReward로 보상 전달
+→ 종료 조건 충족 시 EndEpisode 호출
+```
+따라서 관측과 행동의 연결은 DronePursuitAgent, 보상 전달과 실행 순서 관리는 ComparisonManager, 실제 환경의 동작과 보상 계산은 DroneEnv에 나누어 구현되어 있다.
+
+### PPO와 PPO+LSTM의 학습 설정 분기
+
+두 모델은 같은 PPO 학습기와 기본 설정을 사용한다. 기본 YAML에는 다음과 같이 LSTM 메모리 설정이 포함되어 있다.
+
+```text
+network_settings:
+  normalize: false
+  hidden_units: 128
+  num_layers: 2
+  memory:
+    memory_size: 128
+    sequence_length: 32
+```
+train.ps1은 -Model LSTM이면 메모리 설정을 유지하고, -Model PPO이면 memory 블록을 제거한 설정으로 학습한다. 이 방식으로 기본 은닉층과 PPO 설정을 공유하면서 순환 메모리 사용 여부를 바꾼다.
+
+memory_size는 ML-Agents의 순환 메모리 크기 설정이고, sequence_length는 순환망 학습에 사용하는 시퀀스 길이이다.
 
 #### PPO
 PpoBrain은 현재 관측을 입력하고 모델의 출력을 행동값으로 변환한다. 관측에는 마지막으로 확인한 플레이어 정보도 포함된다.
@@ -840,7 +911,6 @@ PPO+LSTM의 정책망 파라미터 수는 PPO(MLP)의 약 3.13배이다. 공통 
 |---|---|
 |운영체제|Windows 11|
 |CPU|Intel Core i7-12700|
-|학습 장치|GPU RTX 3070|
 |Unity|6000.3.23f1|
 |Python|3.10.11|
 |ML-Agents Python 패키지|1.1.0|
